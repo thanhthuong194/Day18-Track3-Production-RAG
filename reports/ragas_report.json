@@ -1,0 +1,81 @@
+{
+  "aggregate": {
+    "faithfulness": 0.6275537439613527,
+    "answer_relevancy": 0.7098693064182194,
+    "context_precision": 0.14607142857142857,
+    "context_recall": 0.8226352813852814
+  },
+  "num_questions": 20,
+  "failures": [
+    {
+      "question": "Bộ tài liệu gồm bao nhiêu tệp PDF chính?",
+      "worst_metric": "context_precision",
+      "score": 0.08571428571428572,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Increase reranking quality and metadata filtering"
+    },
+    {
+      "question": "Bộ dữ liệu mẫu có tệp nào liên quan báo cáo không?",
+      "worst_metric": "context_precision",
+      "score": 0.08571428571428572,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Increase reranking quality and metadata filtering"
+    },
+    {
+      "question": "Có thể dùng bộ dữ liệu này để demo RAG đa lĩnh vực không?",
+      "worst_metric": "context_precision",
+      "score": 0.1357142857142857,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Increase reranking quality and metadata filtering"
+    },
+    {
+      "question": "Nghị định 13/2023 được dùng cho dạng câu hỏi nào?",
+      "worst_metric": "answer_relevancy",
+      "score": 0.125,
+      "diagnosis": "Answer mismatch with question intent",
+      "suggested_fix": "Improve answer prompt and query understanding"
+    },
+    {
+      "question": "Bộ dữ liệu mẫu có tệp nào liên quan đến nghị định không?",
+      "worst_metric": "context_precision",
+      "score": 0.22142857142857142,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Increase reranking quality and metadata filtering"
+    },
+    {
+      "question": "BCTC phù hợp cho dạng câu hỏi nào?",
+      "worst_metric": "context_precision",
+      "score": 0.17142857142857143,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Increase reranking quality and metadata filtering"
+    },
+    {
+      "question": "File nào trong data có tên BCTC?",
+      "worst_metric": "context_precision",
+      "score": 0.08571428571428572,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Increase reranking quality and metadata filtering"
+    },
+    {
+      "question": "Nếu hỏi về báo cáo tài chính thì nên truy xuất file nào?",
+      "worst_metric": "context_precision",
+      "score": 0.08571428571428572,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Increase reranking quality and metadata filtering"
+    },
+    {
+      "question": "Trong bộ dữ liệu có tài liệu nào thuộc nhóm policy/pháp lý?",
+      "worst_metric": "context_precision",
+      "score": 0.07142857142857142,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Increase reranking quality and metadata filtering"
+    },
+    {
+      "question": "Nghị định số 13/2023 tập trung vào chủ đề gì?",
+      "worst_metric": "context_precision",
+      "score": 0.12142857142857143,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Increase reranking quality and metadata filtering"
+    }
+  ]
+}
