@@ -1,0 +1,20 @@
+[project]
+name = "day18-track3-production-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=2.33.0",
+    "pypdf>=5.5.0",
+    "python-dotenv>=1.1.0",
+    "qdrant-client>=1.17.1",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.4.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.0",
+    "ruff>=0.11.0",
+]

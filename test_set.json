@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Tài liệu nào nói về bảo vệ dữ liệu cá nhân?",
+    "ground_truth": "Nghị định số 13/2023 về bảo vệ dữ liệu cá nhân."
+  },
+  {
+    "question": "Nghị định số 13/2023 tập trung vào chủ đề gì?",
+    "ground_truth": "Bảo vệ dữ liệu cá nhân tại Việt Nam."
+  },
+  {
+    "question": "Nghị định số 13/2023 có liên quan đến dữ liệu cá nhân không?",
+    "ground_truth": "Có, tài liệu quy định về bảo vệ dữ liệu cá nhân."
+  },
+  {
+    "question": "Tên đầy đủ của file nghị định trong thư mục data là gì?",
+    "ground_truth": "Nghi_dinh_so_13-2023_ve_bao_ve_du_lieu_ca_nhan_508ee.pdf."
+  },
+  {
+    "question": "Tài liệu BCTC là viết tắt của nội dung nào?",
+    "ground_truth": "BCTC là báo cáo tài chính."
+  },
+  {
+    "question": "Trong bộ dữ liệu có tài liệu báo cáo tài chính không?",
+    "ground_truth": "Có, tài liệu BCTC.pdf."
+  },
+  {
+    "question": "File nào trong data có tên BCTC?",
+    "ground_truth": "BCTC.pdf."
+  },
+  {
+    "question": "Bộ tài liệu gồm bao nhiêu tệp PDF chính?",
+    "ground_truth": "Có 2 tệp PDF chính trong data."
+  },
+  {
+    "question": "Một tài liệu liên quan dữ liệu cá nhân và một tài liệu tài chính là gì?",
+    "ground_truth": "Nghị định số 13/2023 và BCTC."
+  },
+  {
+    "question": "Tài liệu pháp lý trong bộ dữ liệu là tài liệu nào?",
+    "ground_truth": "Nghị định số 13/2023 về bảo vệ dữ liệu cá nhân."
+  },
+  {
+    "question": "Tài liệu nào phù hợp để trả lời câu hỏi về bảo mật dữ liệu?",
+    "ground_truth": "Nghị định số 13/2023 về bảo vệ dữ liệu cá nhân."
+  },
+  {
+    "question": "Nếu hỏi về báo cáo tài chính thì nên truy xuất file nào?",
+    "ground_truth": "BCTC.pdf."
+  },
+  {
+    "question": "Trong bộ dữ liệu có tài liệu nào thuộc nhóm policy/pháp lý?",
+    "ground_truth": "Nghị định số 13/2023."
+  },
+  {
+    "question": "Trong bộ dữ liệu có tài liệu nào thuộc nhóm finance?",
+    "ground_truth": "BCTC.pdf."
+  },
+  {
+    "question": "Nghị định 13/2023 được dùng cho dạng câu hỏi nào?",
+    "ground_truth": "Các câu hỏi về bảo vệ dữ liệu cá nhân."
+  },
+  {
+    "question": "BCTC phù hợp cho dạng câu hỏi nào?",
+    "ground_truth": "Các câu hỏi về báo cáo tài chính."
+  },
+  {
+    "question": "Tên gọi ngắn gọn của tài liệu bảo vệ dữ liệu cá nhân là gì?",
+    "ground_truth": "Nghị định 13/2023."
+  },
+  {
+    "question": "Bộ dữ liệu mẫu có tệp nào liên quan đến nghị định không?",
+    "ground_truth": "Có, tệp Nghi_dinh_so_13-2023_ve_bao_ve_du_lieu_ca_nhan_508ee.pdf."
+  },
+  {
+    "question": "Bộ dữ liệu mẫu có tệp nào liên quan báo cáo không?",
+    "ground_truth": "Có, tệp BCTC.pdf."
+  },
+  {
+    "question": "Có thể dùng bộ dữ liệu này để demo RAG đa lĩnh vực không?",
+    "ground_truth": "Có, vì có cả tài liệu pháp lý và tài liệu tài chính."
+  }
+]
